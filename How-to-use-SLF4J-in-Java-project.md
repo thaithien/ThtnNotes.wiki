@@ -20,7 +20,7 @@ Verify that `mvn clean install` command is successfully completed.
 ..
 ```
 For easy coding, let's import this Maven project to Eclipse:
-![ImportToEclipse](http://dsfsf)
+![ImportToEclipse](https://github.com/thaithien/ThienNotes/blob/master/java/ImportToEclipse.PNG)
 
 
 
