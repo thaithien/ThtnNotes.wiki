@@ -1,5 +1,5 @@
 
-Let's create a new project with Maven command in Batch mode 
+Let's create a new project with Maven command in Batch mode  
 `mvn archetype:generate -B -DgroupId=com.thien -DartifactId=PracticeSFL4J`  
 
 In pom.xml file, add dependency for SLF4J:
