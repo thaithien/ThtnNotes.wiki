@@ -22,3 +22,6 @@ Add the following XML snippet to *pom.xml* for integrating PowerMock Mockito API
   </dependency>
 </dependencies>
 ```
+
+
+[] TODO: How to in Gradle Build
