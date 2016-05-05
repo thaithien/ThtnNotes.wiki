@@ -1,6 +1,6 @@
 
 
-## Add the following XML snippet to ~pom.xml~ for integrating PowerMock Mockito API with Junit:
+Add the following XML snippet to *pom.xml* for integrating PowerMock Mockito API with Junit:
 ```xml
 <properties>
   <powermock.version>1.5.1</powermock.version>
