@@ -46,6 +46,10 @@ It tell us that we don't config SLF4J yet.
 ![NULL SLF4J](https://github.com/thaithien/ThienNotes/blob/master/java/SLF4J_Chart.PNG)
 
 
+Refs
+http://www.java2blog.com/2016/05/log4j-properties-file-example.html
 
 Credits:  
 [6 minute SLF4J tutorial for the beginner (2013-06)](https://www.youtube.com/watch?v=tMLEbGJ2z7I)
+
+
